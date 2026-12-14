@@ -1,0 +1,15 @@
+streamlit>=1.36
+pdfplumber>=0.11
+PyMuPDF>=1.24
+python-docx>=1.1
+nltk>=3.8
+textstat>=0.7
+spacy>=3.7
+scikit-learn>=1.4
+numpy>=1.26
+pandas>=2.2
+reportlab>=4.2
+transformers>=4.42
+torch>=2.2
+groq>=0.9
+matplotlib>=3.8
